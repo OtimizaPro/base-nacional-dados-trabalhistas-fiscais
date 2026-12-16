@@ -34,7 +34,9 @@
         "salario-familia",
         "fgts",
         "seguro-desemprego",
-        "piso-estadual"
+        "piso-estadual",
+        "simples-domestico",
+        "jornada"
       ]
     },
     "abrangencia": {
